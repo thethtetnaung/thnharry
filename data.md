@@ -1,4 +1,4 @@
 # **You have been rickrolled buddy**
 
-![Image](https://jollycontrarian.com/index.php?title=File:Rickroll.jpg)
+![Image](https://jollycontrarian.com/images/6/6c/Rickroll.jpg)
 
