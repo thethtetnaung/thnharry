@@ -1,1 +1,1 @@
-I am bored bruh! I just want to doomscrolling's in my bed
+I am bored bruh! I just want to doomscroll and rot in my bed
